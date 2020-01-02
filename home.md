@@ -8,7 +8,7 @@ Open VirtualBox, select the running windows-vm virtual machine, and click `Show`
 
 ### Step 2, Open Shared (\\VBoxSrv) (Z:)
 
-Open the Windows Explorer, select `This PC`, and open `Shared (\\VBoxSrv) (Z:)`. Don't worry about the red bar. This will be solved by the next steps.
+Open the Windows Explorer, select `This PC`, and open `Shared (\\VBoxSrv) (Z:)`. Don't worry about the red bar. This will be resolved by the next steps.
 
 ![Open_Shared_Drive_Z](uploads/a5c7f70f1cbbb9e2526b80e3db96e39b/Open_Shared_Drive_Z.png)
 
