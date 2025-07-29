@@ -30,4 +30,4 @@ A Windows PowerShell window will appear and close when `Provision.ps1` has compl
 
 ![Provision.ps1_Output](uploads/e36c5023c467caa9d4de64088addc078/Provision.ps1_Output.png)
 
-Continue on to [the next steps](https://gitlab.com/tvaughan/windows-vm#run-make-run-compile).
+Continue on to [the next steps](https://github.com/tvaughan/windows-vm#run-make-run-compile).
